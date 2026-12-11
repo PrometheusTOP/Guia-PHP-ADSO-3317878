@@ -1,0 +1,84 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+.encabezado-pagina {
+    text-align: center;
+    padding: 36px 20px 28px 20px;
+}
+
+.encabezado-pagina h1 {
+    font-size: 24px;
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.encabezado-pagina p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.panel-tarjetas {
+    max-width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 20px 40px 20px;
+}
+
+.tarjeta-modulo {
+    padding: 24px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: #ffffff;
+    margin-bottom: 24px;
+}
+
+.tarjeta-modulo h3 {
+    font-size: 18px;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.tarjeta-modulo p {
+    font-size: 14px;
+    color: #475569;
+    line-height: 1.5;
+    margin-bottom: 14px;
+}
+
+.etiqueta-estado {
+    display: inline-block;
+    padding: 4px 12px;
+    background-color: #f1f5f9;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #334155;
+    margin-bottom: 16px;
+}
+
+.boton-tarjeta {
+    display: block;
+    width: fit-content;
+    padding: 10px 20px;
+    background-color: #0056b3;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.boton-tarjeta:hover {
+    background-color: #004494;
+}
